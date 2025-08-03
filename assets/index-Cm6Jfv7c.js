@@ -14379,7 +14379,7 @@ const lc =
                         children: [
                           i.jsx("img", { src: Nv, alt: "Pictor Network" }),
                           i.jsx("a", {
-                            href: "https://x.com/pictor_network",
+                            href: "https://www.pictor-network.xyz/",
                             target: "_blank",
                             rel: "noopener",
                             children: i.jsx("img", {
@@ -14389,7 +14389,7 @@ const lc =
                             }),
                           }),
                           i.jsx("a", {
-                            href: "https://t.me/pictor_community",
+                            href: "https://t.me/pictor_network",
                             target: "_blank",
                             rel: "noopener",
                             children: i.jsx("img", {
