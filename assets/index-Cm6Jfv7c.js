@@ -14027,7 +14027,7 @@ const lc =
               children: i.jsx("div", {
                 className: "logo",
                 children: i.jsx("a", {
-                  href: "https://pictor.network/",
+                  href: "https://pictor-network.xyz/",
                   className: "mobile-brand",
                   children: i.jsx("img", {
                     src: lc,
@@ -14045,7 +14045,7 @@ const lc =
             children: [
               i.jsx("a", {
                 className: "navbar-brand",
-                href: "https://pictor.network/",
+                href: "https://pictor-network.xyz/",
                 children: i.jsx("img", {
                   src: lc,
                   alt: "Decentralized GPU Aggregator Network",
@@ -14105,7 +14105,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Pictor Render",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/docs/products/pictor-render",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Pictor Render",
                               }),
@@ -14117,7 +14117,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Ultra Render AI",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/docs/products/pictor-ultra-render-ai",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Ultra Render AI",
                               }),
@@ -14129,7 +14129,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Pictor Worker",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/docs/products/pictor-worker",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Pictor Worker",
                               }),
@@ -14141,7 +14141,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Pictor Explorer",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/docs/products/pictor-explorer",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Pictor Explorer",
                               }),
@@ -14181,7 +14181,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Checker Node",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/docs/products/pictor-checker-node",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Checker Node",
                               }),
@@ -14193,7 +14193,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Staking",
                                 target: "_blank",
-                                href: "http://docs.pictor.network",
+                                href: "http://docs.pictor-network.xyz",
                                 className: "dropdown-item",
                                 children: "Staking",
                               }),
@@ -14205,7 +14205,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Airdrop",
                                 target: "_blank",
-                                href: "http://docs.pictor.network",
+                                href: "http://docs.pictor-network.xyz",
                                 className: "dropdown-item",
                                 children: "Airdrop",
                               }),
@@ -14221,7 +14221,7 @@ const lc =
                       children: i.jsx("a", {
                         title: "Roadmap",
                         target: "_blank",
-                        href: "https://docs.pictor.network/",
+                        href: "https://docs.pictor-network.xyz/",
                         className: "nav-link",
                         children: "Roadmap",
                       }),
@@ -14257,7 +14257,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Documentation",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Documentation",
                               }),
@@ -14269,7 +14269,7 @@ const lc =
                               children: i.jsx("a", {
                                 title: "Tokenomics",
                                 target: "_blank",
-                                href: "https://docs.pictor.network/",
+                                href: "https://docs.pictor-network.xyz/",
                                 className: "dropdown-item",
                                 children: "Tokenomics",
                               }),
@@ -14280,7 +14280,7 @@ const lc =
                             //     "menu-item menu-item-type-custom menu-item-object-custom menu-item-4227 nav-item",
                             //   children: i.jsx("a", {
                             //     title: "Blogs",
-                            //     href: "https://blog.pictor.network/",
+                            //     href: "https://blog.pictor-network.xyz/",
                             //     className: "dropdown-item",
                             //     children: "Blogs",
                             //   }),
@@ -14292,7 +14292,7 @@ const lc =
                             //   children: i.jsx("a", {
                             //     title: "Terms of Service",
                             //     target: "_blank",
-                            //     href: "https://pictor.network/terms/",
+                            //     href: "https://pictor-network.xyz/terms/",
                             //     className: "dropdown-item",
                             //     children: "Terms of Service",
                             //   }),
@@ -14304,7 +14304,7 @@ const lc =
                             //   children: i.jsx("a", {
                             //     title: "Privacy Policy",
                             //     target: "_blank",
-                            //     href: "https://pictor.network/privacy-policy/",
+                            //     href: "https://pictor-network.xyz/privacy-policy/",
                             //     className: "dropdown-item",
                             //     children: "Privacy Policy",
                             //   }),
@@ -14452,7 +14452,7 @@ const lc =
                             children: i.jsx("a", {
                               target: "_blank",
                               rel: "noopener",
-                              href: "https://docs.pictor.network/docs/company/",
+                              href: "https://docs.pictor-network.xyz/",
                               children: "About Us",
                             }),
                           }),
@@ -14463,7 +14463,7 @@ const lc =
                             children: i.jsx("a", {
                               target: "_blank",
                               rel: "noopener",
-                              href: "https://docs.pictor.network/",
+                              href: "https://docs.pictor-network.xyz/",
                               children: "Documentation",
                             }),
                           }),
@@ -19951,7 +19951,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                   children: i.jsx("div", {
                     className: "elementor-widget-container",
                     children: i.jsx("a", {
-                      href: "https://testnet.pictor.network/",
+                      href: "https://testnet.pictor-network.xyz/",
                       className: "section-2-item flex active",
                       style: {
                         height: "100%",
@@ -19994,19 +19994,19 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
       children: [
         {
           title: "Pictor Render",
-          href: "https://docs.pictor.network/docs/products/pictor-render",
+          href: "https://docs.pictor-network.xyz/",
         },
         {
           title: "Ultra Render AI",
-          href: "https://docs.pictor.network/docs/products/pictor-ultra-render-ai",
+          href: "https://docs.pictor-network.xyz/",
         },
         {
           title: "Pictor Worker",
-          href: "https://docs.pictor.network/docs/products/pictor-worker",
+          href: "https://docs.pictor-network.xyz/",
         },
         {
           title: "Pictor Explorer",
-          href: "https://docs.pictor.network/docs/products/pictor-explorer",
+          href: "https://docs.pictor-network.xyz/",
         },
       ],
     },
@@ -20016,24 +20016,24 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
       children: [
         {
           title: "Checker Node",
-          href: "https://docs.pictor.network/docs/products/pictor-checker-node",
+          href: "https://docs.pictor-network.xyz/",
         },
-        { title: "Staking", href: "http://docs.pictor.network" },
-        { title: "Airdrop", href: "http://docs.pictor.network" },
+        { title: "Staking", href: "http://docs.pictor-network.xyz" },
+        { title: "Airdrop", href: "http://docs.pictor-network.xyz" },
       ],
     },
-    { id: "roadmap", title: "Roadmap", href: "https://docs.pictor.network/" },
+    { id: "roadmap", title: "Roadmap", href: "https://docs.pictor-network.xyz/" },
     {
       id: "company-resources",
       title: "Company Resources",
       children: [
-        { title: "Documentation", href: "https://docs.pictor.network/" },
-        { title: "Tokenomics", href: "https://docs.pictor.network/" },
-        // { title: "Blogs", href: "https://blog.pictor.network/" },
-        // { title: "Terms of Service", href: "https://pictor.network/terms/" },
+        { title: "Documentation", href: "https://docs.pictor-network.xyz/" },
+        { title: "Tokenomics", href: "https://docs.pictor-network.xyz/" },
+        // { title: "Blogs", href: "https://blog.pictor-network.xyz/" },
+        // { title: "Terms of Service", href: "https://pictor-network.xyz/terms/" },
         // {
         //   title: "Privacy Policy",
-        //   href: "https://pictor.network/privacy-policy/",
+        //   href: "https://pictor-network.xyz/privacy-policy/",
         // },
       ],
     },
@@ -20051,7 +20051,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
           className: "header-mobile-bar",
           children: [
             i.jsx("a", {
-              href: "https://pictor.network/",
+              href: "https://pictor-network.xyz/",
               className: "header-mobile-logo",
               children: i.jsx("img", { src: lc, alt: "Pictor Network" }),
             }),
@@ -20159,7 +20159,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
   Kb = "/assets/card1-D8EJyFs_.png",
   Jb = "/assets/card2-Bfz3LPDh.png",
   Pb = "/assets/card3-BCu0jrre.png",
-  ec = "https://apiv2.pictor.network",
+  ec = "https://apiv2.pictor-network.xyz",
   tc = {
     TESTNET_TRACTION: `${ec}/api/dashboard/testnet-traction`,
     STATS: `${ec}/api/dashboard/stats`,
@@ -20278,7 +20278,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                         className: "btn-group-center",
                         children: [
                           i.jsx("a", {
-                            href: "https://testnet.pictor.network/",
+                            href: "https://testnet.pictor-network.xyz/",
                             target: "_blank",
                             className: "btn-secondary",
                             children: i.jsx("p", {
@@ -20430,7 +20430,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                     children: [
                       i.jsx("li", {
                         children: i.jsx("a", {
-                          href: "https://pictor.network/",
+                          href: "https://pictor-network.xyz/",
                           children: "Home",
                         }),
                       }),
@@ -20528,7 +20528,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                                       style: { color: "#1155cc" },
                                       children: i.jsx("a", {
                                         style: { color: "#1155cc" },
-                                        href: "https://pictor.network/terms",
+                                        href: "https://pictor-network.xyz/terms",
                                         target: "_blank",
                                         rel: "noreferrer noopener",
                                         children: i.jsx("span", {
@@ -20536,7 +20536,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                                             textDecoration: "underline",
                                           },
                                           children:
-                                            " https://pictor.network/terms",
+                                            " https://pictor-network.xyz/terms",
                                         }),
                                       }),
                                     }),
@@ -20567,10 +20567,10 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                                           color: "#1155cc",
                                           textDecoration: "underline",
                                         },
-                                        href: "https://pictor.network/",
+                                        href: "https://pictor-network.xyz/",
                                         target: "_blank",
                                         rel: "noreferrer noopener",
-                                        children: " https://pictor.network ",
+                                        children: " https://pictor-network.xyz ",
                                       }),
                                     }),
                                   }),
@@ -21707,10 +21707,10 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                                 children: [
                                   'If you wish to stop receiving marketing or promotional communications or to opt out of the use of your information for the purposes described in this policy, please follow the opt-out instructions, such as clicking "Unsubscribe" (or similar opt-out language), in those communications. You can also contact us at',
                                   i.jsx("a", {
-                                    href: "mailto:support@pictor.network",
+                                    href: "mailto:support@pictor-network.xyz",
                                     target: "_blank",
                                     rel: "noreferrer noopener",
-                                    children: "support@pictor.network",
+                                    children: "support@pictor-network.xyz",
                                   }),
                                   "to opt out. Despite your indicated email preferences, we may send you service-related communications, including notices of any updates to our terms of service or this policy. Please understand that you will not be allowed to opt–out of certain communications required to comply with applicable laws, rules, and regulations or other legal and related notices concerning your relationship to the Services.",
                                 ],
@@ -21755,10 +21755,10 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                                           color: "#1155cc",
                                           textDecoration: "underline",
                                         },
-                                        href: "mailto:support@pictor.network",
+                                        href: "mailto:support@pictor-network.xyz",
                                         target: "_blank",
                                         rel: "noreferrer noopener",
-                                        children: "support@pictor.network",
+                                        children: "support@pictor-network.xyz",
                                       }),
                                     }),
                                   }),
@@ -23195,12 +23195,12 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                   style: { color: "#1155cc", textDecoration: "underline" },
                   children: i.jsx("a", {
                     style: { color: "#1155cc", textDecoration: "underline" },
-                    href: "mailto:support@pictor.network",
+                    href: "mailto:support@pictor-network.xyz",
                     target: "_blank",
                     rel: "noopener",
                     children: i.jsx("span", {
                       style: { fontWeight: "400" },
-                      children: "support@pictor.network",
+                      children: "support@pictor-network.xyz",
                     }),
                   }),
                 }),
@@ -23233,7 +23233,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                     children: [
                       i.jsx("li", {
                         children: i.jsx("a", {
-                          href: "https://pictor.network/",
+                          href: "https://pictor-network.xyz/",
                           children: "Home",
                         }),
                       }),
@@ -23322,7 +23322,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                                     i.jsx("b", { children: "we" }),
                                     "”, or “",
                                     i.jsx("b", { children: "our" }),
-                                    "”). This Agreement sets forth the terms and conditions that govern your use of and access to the products, materials, and services provided through or on the pictor.network website (the “",
+                                    "”). This Agreement sets forth the terms and conditions that govern your use of and access to the products, materials, and services provided through or on the pictor-network.xyz website (the “",
                                     i.jsx("b", { children: "Website" }),
                                     "”), including any Company-provided computer or mobile software or application (collectively, the “",
                                     i.jsx("b", { children: "Services" }),
