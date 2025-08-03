@@ -20287,7 +20287,7 @@ const Hb = [ex, tx, nx, ax, ix, lx, sx],
                             }),
                           }),
                           i.jsx("a", {
-                            href: "https://pictor.gitbook.io/pictor-docs",
+                            href: "https://docs.pictor-network.xyz",
                             target: "_blank",
                             className: "btn-secondary-light",
                             children: i.jsx("p", {
